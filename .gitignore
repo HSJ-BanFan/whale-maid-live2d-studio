@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.wrangler/
+.hyperframes/
+
+# OS & editor files
+.DS_Store
+*.log
+
+# Local raw sources, recordings, and one-off delivery scripts
+raw_layers/
+showcase/
+*.zip
+*.mp4
+scripts/author_showcase.py
+scripts/record_showcase.mjs
+scripts/record_effects_only.mjs
+scripts/prepare_effects_delivery.py
+scripts/qa_showcase.mjs
+scripts/process_lumi_rig.mjs
